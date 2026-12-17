@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأحمدي للسفر والسياحة</title>
+<meta name="description" content="الأحمدي للسفر والسياحة: تذاكر طيران ووجبات بأسعار مميزة إلى القاهرة وجدة والرياض.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{brand:{DEFAULT:'#2f7694',dark:'#1d4f66',deep:'#143a4d'},gold:{DEFAULT:'#e3a63c',dark:'#c98b22'},sand:'#fbf7ef'},fontFamily:{cairo:['Cairo','sans-serif']}}}}
+</script>
+<style>
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif}
+section[id]{scroll-margin-top:80px}
+.hero{background:radial-gradient(circle at 20% 20%,rgba(227,166,60,.35),transparent 40%),linear-gradient(135deg,#143a4d 0%,#2f7694 60%,#4a97b3 100%)}
+.card{transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 35px rgba(20,58,77,.15)}
+</style>
+</head>
+<body class="bg-white text-slate-800">
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-2">
+      <img src="logo.png" alt="شعار الأحمدي للسفر والسياحة" class="h-11 w-auto">
+    </a>
+    <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+      <a href="#home" class="hover:text-brand">الرئيسية</a>
+      <a href="#packages" class="hover:text-brand">باقاتنا</a>
+      <a href="#why" class="hover:text-brand">لماذا نحن</a>
+      <a href="#reviews" class="hover:text-brand">آراء العملاء</a>
+      <a href="#contact" class="hover:text-brand">تواصل معنا</a>
+    </nav>
+    <a href="#booking" class="bg-gold hover:bg-gold-dark text-white text-sm font-bold px-4 py-2 rounded-lg transition">احجز رحلتك</a>
+  </div>
+</header>
+
+<!-- البانر -->
+<section id="home" class="hero text-white">
+  <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 text-center md:text-right">
+    <span class="inline-block bg-white/15 text-sm px-4 py-1 rounded-full mb-5">✨ استمتع بالسفر بأفضل قيمة</span>
+    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">سافر معنا إلى <br class="hidden md:block"><span class="text-gold">أجمل الوجهات</span> بأسعار لا تُنافس</h1>
+    <p class="mt-5 text-lg text-white/85 max-w-xl md:mr-0 mx-auto md:mx-0">تذاكر طيران مع وجبة على متن الرحلة بين الخرطوم والقاهرة وجدة والرياض، بخدمة موثوقة وحجز سهل.</p>
+    <div class="mt-8 flex flex-wrap gap-3 justify-center md:justify-start">
+      <a href="#packages" class="bg-gold hover:bg-gold-dark text-white font-bold px-7 py-3 rounded-xl transition">استعرض العروض</a>
+      <a href="#contact" class="border border-white/60 hover:bg-white/10 font-bold px-7 py-3 rounded-xl transition">تواصل معنا الآن</a>
+    </div>
+    <p class="mt-6 text-sm text-white/80">✈️ حجز سريع &nbsp;•&nbsp; ✅ تأكيد فوري &nbsp;•&nbsp; 🍽️ وجبة مشمولة</p>
+  </div>
+</section>
+
+<!-- الباقات -->
+<section id="packages" class="bg-sand py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold text-center text-brand-deep">أشهر الباقات السياحية</h2>
+    <p class="text-center text-slate-500 mt-2">رحلات متكاملة بسعر واضح ومناسب</p>
+    <div id="cards" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+  </div>
+</section>
+
+<!-- لماذا نحن -->
+<section id="why" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold text-center text-brand-deep">لماذا تسافر معنا؟</h2>
+    <p class="text-center text-slate-500 mt-2">نضمن لك الراحة والتميز في كل خطوة</p>
+    <div class="mt-10 grid gap-5 sm:grid-cols-2">
+      <div class="card flex gap-4 items-start bg-white border border-slate-100 rounded-2xl p-5 shadow-sm"><div class="text-4xl">🎫</div><div><h3 class="font-bold text-lg text-brand-dark">تذاكر مضمونة</h3><p class="text-slate-500 text-sm mt-1">حجوزات مؤكدة على شركات طيران موثوقة بتأكيد فوري.</p></div></div>
+      <div class="card flex gap-4 items-start bg-white border border-slate-100 rounded-2xl p-5 shadow-sm"><div class="text-4xl">🍽️</div><div><h3 class="font-bold text-lg text-brand-dark">وجبة مشمولة</h3><p class="text-slate-500 text-sm mt-1">كل باقة تتضمن وجبة، لتسافر براحة دون تكاليف إضافية.</p></div></div>
+      <div class="card flex gap-4 items-start bg-white border border-slate-100 rounded-2xl p-5 shadow-sm"><div class="text-4xl">🎧</div><div><h3 class="font-bold text-lg text-brand-dark">دعم فني متواصل</h3><p class="text-slate-500 text-sm mt-1">فريق جاهز للرد على استفساراتك ومساعدتك في كل مرحلة.</p></div></div>
+      <div class="card flex gap-4 items-start bg-white border border-slate-100 rounded-2xl p-5 shadow-sm"><div class="text-4xl">🏷️</div><div><h3 class="font-bold text-lg text-brand-dark">أفضل الأسعار</h3><p class="text-slate-500 text-sm mt-1">أسعار واضحة تبدأ من 100$ تناسب ميزانيتك.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- شريط الأرقام -->
+<section class="bg-brand-dark text-white py-14">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+    <div><div class="text-4xl mb-1">🏆</div><div class="text-4xl font-extrabold text-gold">+10 سنوات</div><div class="text-white/80 text-sm">خبرة في تنظيم الرحلات</div></div>
+    <div><div class="text-4xl mb-1">🌍</div><div class="text-4xl font-extrabold text-gold">+4</div><div class="text-white/80 text-sm">وجهات نخدمها</div></div>
+    <div><div class="text-4xl mb-1">⭐</div><div class="text-4xl font-extrabold text-gold">+1,000</div><div class="text-white/80 text-sm">مسافر سعيد</div></div>
+  </div>
+</section>
+
+<!-- آراء المسافرين -->
+<section id="reviews" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold text-center text-brand-deep">آراء مسافرينا</h2>
+    <p class="text-center text-slate-500 mt-2">شهادات من مسافرين شاركونا رحلتهم</p>
+    <div class="mt-10 grid gap-6 md:grid-cols-3">
+      <div class="card bg-white border border-slate-100 rounded-2xl p-6 shadow-sm text-center"><div class="w-14 h-14 mx-auto rounded-full bg-brand text-white flex items-center justify-center text-xl font-bold">خ</div><div class="text-gold mt-3">★★★★★</div><h3 class="font-bold mt-1">خالد العتيبي</h3><p class="text-sm text-slate-500 mt-2">خدمة ممتازة وحجز سريع إلى الرياض. الوجبة كانت جيدة والسعر مناسب.</p></div>
+      <div class="card bg-white border border-slate-100 rounded-2xl p-6 shadow-sm text-center"><div class="w-14 h-14 mx-auto rounded-full bg-gold text-white flex items-center justify-center text-xl font-bold">س</div><div class="text-gold mt-3">★★★★★</div><h3 class="font-bold mt-1">سارة عبد الله</h3><p class="text-sm text-slate-500 mt-2">تعامل راقٍ وتأكيد فوري للحجز، وصلنا إلى جدة براحة تامة.</p></div>
+      <div class="card bg-white border border-slate-100 rounded-2xl p-6 shadow-sm text-center"><div class="w-14 h-14 mx-auto rounded-full bg-brand-dark text-white flex items-center justify-center text-xl font-bold">أ</div><div class="text-gold mt-3">★★★★★</div><h3 class="font-bold mt-1">أحمد المري</h3><p class="text-sm text-slate-500 mt-2">رحلة منظمة إلى القاهرة وفريق متعاون من الحجز حتى العودة. شكراً لكم.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- نموذج الحجز -->
+<section id="booking" class="bg-sand py-16">
+  <div class="max-w-xl mx-auto px-4">
+    <div class="bg-white rounded-3xl shadow-xl p-6 md:p-9">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-center text-brand-deep">احجز رحلتك القادمة الآن</h2>
+      <p class="text-center text-slate-500 mt-2 text-sm">اترك بياناتك وسنتواصل معك عبر واتساب خلال دقائق</p>
+      <div class="mt-6 space-y-4">
+        <div><label class="block text-sm font-semibold mb-1" for="name">الاسم الكامل</label>
+          <input id="name" type="text" placeholder="أدخل اسمك الكامل" class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand"></div>
+        <div><label class="block text-sm font-semibold mb-1" for="phone">رقم الواتساب</label>
+          <input id="phone" type="tel" dir="ltr" placeholder="+249 90 237 5181" class="w-full border border-slate-200 rounded-xl px-4 py-3 text-right focus:outline-none focus:ring-2 focus:ring-brand"></div>
+        <div class="grid grid-cols-2 gap-3">
+          <div><label class="block text-sm font-semibold mb-1" for="dest">الوجهة المطلوبة</label>
+            <select id="dest" class="w-full border border-slate-200 rounded-xl px-3 py-3 bg-white focus:outline-none focus:ring-2 focus:ring-brand"></select></div>
+          <div><label class="block text-sm font-semibold mb-1" for="pax">عدد المسافرين</label>
+            <select id="pax" class="w-full border border-slate-200 rounded-xl px-3 py-3 bg-white focus:outline-none focus:ring-2 focus:ring-brand">
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5 أو أكثر</option></select></div>
+        </div>
+        <button id="send" type="button" class="w-full bg-gold hover:bg-gold-dark text-white font-bold py-3 rounded-xl transition">إرسال الطلب عبر واتساب</button>
+        <p class="text-xs text-center text-slate-400">🔒 بياناتك آمنة تماماً وستُستخدم للتواصل معك فقط</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer id="contact" class="bg-brand-deep text-white pt-12 pb-6">
+  <div class="max-w-6xl mx-auto px-4 grid gap-8 md:grid-cols-3">
+    <div>
+      <img src="logo.png" alt="شعار الأحمدي للسفر والسياحة" class="h-14 w-auto bg-white rounded-xl p-2">
+      <p class="text-white/70 text-sm mt-4">بوابتك لاستكشاف الوجهات بأمان وأفضل الأسعار.</p>
+    </div>
+    <div>
+      <h3 class="font-bold text-lg mb-3">روابط سريعة</h3>
+      <ul class="space-y-2 text-white/75 text-sm">
+        <li><a href="#home" class="hover:text-gold">الرئيسية</a></li>
+        <li><a href="#packages" class="hover:text-gold">باقاتنا</a></li>
+        <li><a href="#why" class="hover:text-gold">لماذا نحن</a></li>
+        <li><a href="#booking" class="hover:text-gold">احجز الآن</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-bold text-lg mb-3">تواصل معنا</h3>
+      <ul class="space-y-2 text-white/75 text-sm">
+        <li>📞 <a dir="ltr" href="tel:+249902375181" class="hover:text-gold">0902375181</a></li>
+        <li>💬 <a href="https://wa.me/249902375181" class="hover:text-gold">واتساب</a></li>
+        <li>✉️ <a href="mailto:alahmdy@gmail.com" class="hover:text-gold">alahmdy@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-4 mt-8 pt-5 border-t border-white/15 text-center text-white/60 text-xs">© 2026 الأحمدي للسفر والسياحة. جميع الحقوق محفوظة.</div>
+</footer>
+
+<!-- زر واتساب عائم -->
+<a href="https://wa.me/249902375181" aria-label="واتساب" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 text-white text-2xl flex items-center justify-center shadow-lg">💬</a>
+
+<script>
+const WA = "249902375181";
+const packages = [
+  {name:"الخرطوم – القاهرة", tag:"مصر", icon:"🏛️", grad:"from-amber-500 to-orange-600"},
+  {name:"الخرطوم – جدة", tag:"السعودية", icon:"🕌", grad:"from-sky-500 to-blue-700"},
+  {name:"الخرطوم – الرياض", tag:"السعودية", icon:"🏙️", grad:"from-teal-500 to-cyan-700"},
+  {name:"القاهرة – الخرطوم", tag:"السودان", icon:"✈️", grad:"from-indigo-500 to-brand-dark"}
+];
+const cards = document.getElementById("cards");
+const dest = document.getElementById("dest");
+packages.forEach(p => {
+  cards.insertAdjacentHTML("beforeend", `
+    <div class="card bg-white rounded-2xl overflow-hidden shadow-md flex flex-col">
+      <div class="h-36 bg-gradient-to-br ${p.grad} text-white flex items-center justify-center text-6xl relative">
+        ${p.icon}<span class="absolute top-3 right-3 text-xs bg-black/25 rounded-full px-3 py-1">${p.tag}</span>
+      </div>
+      <div class="p-5 flex flex-col flex-1">
+        <h3 class="font-extrabold text-lg text-brand-deep">${p.name}</h3>
+        <p class="text-sm text-slate-500 mt-1">✈️ تذكرة طيران &nbsp;•&nbsp; 🍽️ وجبة مشمولة</p>
+        <div class="mt-auto pt-4 flex items-center justify-between">
+          <div><span class="text-xs text-slate-400">ابتداءً من</span> <span class="text-2xl font-extrabold text-gold-dark">100$</span></div>
+          <button data-p="${p.name}" class="book bg-brand hover:bg-brand-dark text-white text-sm font-bold px-4 py-2 rounded-lg transition">احجز الآن</button>
+        </div>
+      </div>
+    </div>`);
+  dest.insertAdjacentHTML("beforeend", `<option>${p.name}</option>`);
+});
+document.querySelectorAll(".book").forEach(b => b.addEventListener("click", () => {
+  dest.value = b.dataset.p;
+  document.getElementById("booking").scrollIntoView({behavior:"smooth"});
+}));
+document.getElementById("send").addEventListener("click", () => {
+  const n = document.getElementById("name").value.trim();
+  const ph = document.getElementById("phone").value.trim();
+  if (!n || !ph) { alert("فضلاً أدخل الاسم ورقم الواتساب"); return; }
+  const msg = `السلام عليكم، أرغب بحجز باقة: ${dest.value}\nعدد المسافرين: ${document.getElementById("pax").value}\nالاسم: ${n}\nرقم الواتساب: ${ph}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank");
+});
+</script>
+</body>
+</html>
